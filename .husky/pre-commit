@@ -1,6 +1,5 @@
 #!/usr/bin/env sh
 . "$(dirname -- "$0")/_/husky.sh"
 
-# npm test
-export PATH="/opt/homebrew/bin:$PATH"
-yarn lint-staged
+export PATH="$PWD/node_modules/.bin:/opt/homebrew/bin:$PATH"
+exec lint-staged
